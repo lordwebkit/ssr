@@ -51,7 +51,7 @@ export default defineNuxtConfig({
   // Режим рендеринга для разных маршрутов
   routeRules: {
     // Главная страница - полный SSR (по умолчанию)
-    '/': { spa: true },
+    '/': { ssr: true },
 
     // О технологиях - SSG (статическая генерация при сборке)
     '/about': { prerender: true },
